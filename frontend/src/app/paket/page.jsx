@@ -32,19 +32,21 @@ export default function PaketPage() {
 
       <main className="flex-1">
         {/* Full-width Hero Banner with Image */}
-        <section className="relative w-full h-[52vh] min-h-[380px] flex items-center justify-center overflow-hidden bg-stone-950 text-white pt-24 pb-12">
-          {/* Background Architectural Photo */}
+        <section className="relative w-full h-[55vh] min-h-[400px] flex items-center justify-center overflow-hidden bg-black text-white pt-24 pb-12">
           <div className="absolute inset-0 z-0">
-            <img src={settings.paketBannerImage} alt="Paket Desain Arsitektur" className="w-full h-full object-cover object-center filter brightness-[0.52] contrast-[1.05]"/>
-            <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent"/>
+            <img src={settings.paketBannerImage} alt="Paket Desain Arsitektur" className="w-full h-full object-cover object-center"/>
+            <div className="absolute inset-0" style={{backgroundImage: 'linear-gradient(to bottom, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.08) 40%, rgba(0,0,0,0.45) 100%)'}}/>
           </div>
 
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-4 drop-shadow-md">
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 text-center">
+            <span style={{display:'block', fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', color:'rgba(255,255,255,0.65)', marginBottom:'16px'}}>
+              SPRIO Architect &amp; Interior
+            </span>
+            <h1 className="font-serif text-white mb-4" style={{fontSize:'clamp(40px, 6vw, 80px)', fontWeight:500, lineHeight:0.95, letterSpacing:'-0.65px'}}>
               {settings.paketTitle}
             </h1>
-            <div className="w-20 h-1 bg-amber-500 mx-auto rounded-full mb-5"/>
-            <p className="max-w-3xl mx-auto text-stone-200 text-sm sm:text-base leading-relaxed font-light drop-shadow">
+            <div style={{width:'48px', height:'1px', background:'var(--color-accent-2)', margin:'0 auto 20px'}}/>
+            <p style={{fontFamily:'Inter,sans-serif', fontSize:'16px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.8)', maxWidth:'560px', margin:'0 auto'}}>
               {settings.paketDesc}
             </p>
           </div>
@@ -55,61 +57,64 @@ export default function PaketPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
               {PACKAGES_DATA.map((pkg, pIdx) => (<ScrollReveal key={pkg.id} animation="fade-up" delay={pIdx * 120} duration={750} className="h-full">
-                  <div className={`relative rounded-sm p-8 flex flex-col justify-between h-full transition-all duration-300 ${pkg.highlight
-                ? 'bg-stone-900 text-white border-2 border-amber-500 shadow-2xl shadow-amber-950/40 lg:-translate-y-2'
-                : 'bg-white text-stone-900 border border-stone-200 shadow-sm hover:shadow-xl'}`}>
+                  <div className={`relative p-8 flex flex-col justify-between h-full transition-all duration-300 ${pkg.highlight
+                ? 'bg-[#1a1a1a] text-white border-2 border-[#64000D] shadow-2xl lg:-translate-y-2'
+                : 'bg-white text-[#333333] border border-[#E5E5E5] hover:shadow-xl'}`}
+                    style={{borderRadius: 0}}>
                     {/* Badge */}
-                    {pkg.badge && (<div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-amber-500 text-stone-950 text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md">
+                    {pkg.badge && (<div className="absolute -top-3.5 left-1/2 -translate-x-1/2 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 shadow-md"
+                        style={{background:'var(--color-accent-2)', borderRadius:0, letterSpacing:'1.3px', fontSize:'11px'}}>
                         {pkg.badge}
                       </div>)}
 
                     <div>
-                      <div className="mb-4">
-                        <h3 className="font-serif text-2xl font-bold mb-1">
+                      <div className="mb-5">
+                        <h3 className="font-serif mb-1" style={{fontSize:'28px', fontWeight:500, lineHeight:1.15}}>
                           Paket {pkg.name}
                         </h3>
-                        <p className={`text-xs ${pkg.highlight ? 'text-stone-400' : 'text-stone-500'}`}>
+                        <p style={{fontFamily:'Inter,sans-serif', fontSize:'13px', color: pkg.highlight ? 'rgba(255,255,255,0.55)' : 'var(--color-muted)'}}>
                           {pkg.tagline}
                         </p>
                       </div>
 
-                      <div className={`mb-6 pb-6 border-b ${pkg.highlight ? 'border-stone-800' : 'border-stone-100'}`}>
-                        <span className={`text-[11px] uppercase tracking-wider block mb-1 ${pkg.highlight ? 'text-stone-400' : 'text-stone-500'}`}>
+                      <div className={`mb-6 pb-6 border-b`} style={{borderColor: pkg.highlight ? 'rgba(255,255,255,0.12)' : 'var(--color-hairline)'}}>
+                        <span style={{fontFamily:'Inter,sans-serif', fontSize:'11px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', display:'block', marginBottom:'6px', color: pkg.highlight ? 'rgba(255,255,255,0.5)' : 'var(--color-muted)'}}>
                           Estimasi Biaya
                         </span>
-                        <span className={`font-serif text-2xl sm:text-3xl font-bold ${pkg.highlight ? 'text-amber-400' : 'text-stone-900'}`}>
+                        <span className="font-serif" style={{fontSize:'28px', fontWeight:500, color: pkg.highlight ? 'var(--color-accent-2)' : 'var(--color-ink)'}}>
                           {pkg.priceLabel}
                         </span>
                       </div>
 
                       {/* Coverage Checklist */}
                       <div className="space-y-3 mb-8">
-                        <span className={`text-xs font-semibold uppercase tracking-wider block ${pkg.highlight ? 'text-stone-300' : 'text-stone-700'}`}>
+                        <span style={{fontFamily:'Inter,sans-serif', fontSize:'11px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', display:'block', color: pkg.highlight ? 'rgba(255,255,255,0.65)' : 'var(--color-ink)'}}>
                           Cakupan Layanan:
                         </span>
-                        {pkg.coverage.map((item, idx) => (<div key={idx} className="flex items-start gap-2.5 text-xs">
-                            <div className={`w-4 h-4 rounded-full flex items-center justify-center shrink-0 mt-0.5 ${pkg.highlight ? 'bg-emerald-500/20 text-emerald-400' : 'bg-emerald-100 text-emerald-600'}`}>
-                              <Check className="w-3 h-3"/>
+                        {pkg.coverage.map((item, idx) => (<div key={idx} className="flex items-start gap-2.5" style={{fontSize:'13px'}}>
+                            <div className="w-4 h-4 flex items-center justify-center shrink-0 mt-0.5" style={{
+                              background: pkg.highlight ? 'rgba(100,0,13,0.3)' : 'rgba(100,0,13,0.08)',
+                              borderRadius: 0
+                            }}>
+                              <Check className="w-3 h-3" style={{color:'var(--color-primary)'}}/>
                             </div>
-                            <span className={pkg.highlight ? 'text-stone-300' : 'text-stone-600'}>
+                            <span style={{color: pkg.highlight ? 'rgba(255,255,255,0.75)' : 'var(--color-body)'}}>
                               {item}
                             </span>
                           </div>))}
                       </div>
                     </div>
 
-                    {/* Card Actions: Lihat Rincian Paket & Pesan WA */}
-                    <div className={`pt-4 border-t space-y-2.5 ${pkg.highlight ? 'border-stone-800' : 'border-stone-100'}`}>
-                      <Link href={`/paket/${pkg.id}`} className={`w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-sm text-xs font-semibold uppercase tracking-wider transition-all duration-300 ${pkg.highlight
-                ? 'bg-amber-600 hover:bg-amber-500 text-white shadow-md hover:scale-[1.02]'
-                : 'bg-stone-900 hover:bg-amber-600 text-white shadow-sm hover:scale-[1.02]'}`}>
+                    {/* Card Actions */}
+                    <div className="pt-4 space-y-2.5" style={{borderTop:`1px solid ${pkg.highlight ? 'rgba(255,255,255,0.12)' : 'var(--color-hairline)'}` }}>
+                      <Link href={`/paket/${pkg.id}`} className="w-full btn-privalia-filled inline-flex items-center justify-center gap-2">
                         <span>Lihat Rincian Jasa Paket</span>
                         <ArrowRight className="w-4 h-4"/>
                       </Link>
 
-                      <a href={getWhatsAppUrl(pkg.waMessage)} target="_blank" rel="noopener noreferrer" className={`w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-sm text-[11px] font-medium tracking-wider transition-colors ${pkg.highlight
-                ? 'text-emerald-400 hover:text-emerald-300 bg-stone-800/80 hover:bg-stone-800'
-                : 'text-emerald-700 hover:text-emerald-800 bg-emerald-50 hover:bg-emerald-100'}`}>
+                      <a href={getWhatsAppUrl(pkg.waMessage)} target="_blank" rel="noopener noreferrer"
+                        className="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 transition-colors"
+                        style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:500, letterSpacing:'0.5px', color: pkg.highlight ? 'rgba(255,255,255,0.65)' : 'var(--color-muted)', background:'transparent', border:'none'}}>
                         <MessageCircle className="w-3.5 h-3.5"/>
                         Konsultasi Cepat via WhatsApp
                       </a>
@@ -254,14 +259,15 @@ export default function PaketPage() {
             </div>
 
             {/* Bottom Callout Banner */}
-            <div className="bg-stone-900 text-white rounded-sm p-8 sm:p-12 text-center border border-stone-800">
-              <h2 className="font-serif text-2xl sm:text-3xl font-bold mb-3">
+            <div className="text-white p-8 sm:p-12 text-center" style={{background:'var(--color-primary)', borderRadius:0}}>
+              <h2 className="font-serif mb-3" style={{fontSize:'clamp(28px, 3vw, 36px)', fontWeight:500, lineHeight:1.15}}>
                 Masih Ragu Memilih Paket yang Tepat?
               </h2>
-              <p className="text-xs sm:text-sm text-stone-400 max-w-xl mx-auto mb-6 leading-relaxed">
+              <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.75)', maxWidth:'480px', margin:'0 auto 24px'}}>
                 Kirimkan ukuran lahan atau gambaran denah awal Anda melalui WhatsApp. Tim arsitek senior kami akan memberikan rekomendasi paket terbaik tanpa dipungut biaya konsultasi awal.
               </p>
-              <a href={getWhatsAppUrl('Halo SPRIO Architect, saya ingin mendiskusikan rekomendasi paket yang paling pas untuk lahan saya.')} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-sm bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs uppercase tracking-wider transition-all shadow-xl hover:scale-105">
+              <a href={getWhatsAppUrl('Halo SPRIO Architect, saya ingin mendiskusikan rekomendasi paket yang paling pas untuk lahan saya.')} target="_blank" rel="noopener noreferrer"
+                className="btn-privalia-filled inline-flex items-center gap-2">
                 <MessageCircle className="w-4 h-4"/>
                 Konsultasikan dengan Arsitek via WhatsApp ({COMPANY_INFO.phoneDisplay})
               </a>

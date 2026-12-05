@@ -2,20 +2,121 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #333333;
+
+  /* Privalia Design Tokens */
+  --color-primary: #64000D;
+  --color-accent-1: #FF3B2E;
+  --color-accent-2: #FF4B34;
+  --color-canvas: #FFFFFF;
+  --color-surface: #EEEEEE;
+  --color-ink: #333333;
+  --color-body: #555555;
+  --color-muted: #6E6E6E;
+  --color-hairline: #E5E5E5;
+  --color-neutral-1: #D6D6D6;
+  --color-neutral-2: #BCBCBC;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --font-serif: "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-serif: "nanSerfDisplay", Georgia, "Times New Roman", serif;
+}
+
+/* Privalia Display Font utility */
+.font-display {
+  font-family: "nanSerfDisplay", Georgia, "Times New Roman", serif;
 }
 
 .font-script {
-  font-family: "Cormorant Garamond", Garamond, Georgia, serif;
+  font-family: "nanSerfDisplay", Georgia, "Times New Roman", serif;
   font-style: italic;
+}
+
+/* Privalia Button: Filled (coral) */
+.btn-privalia-filled {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 24px;
+  background-color: var(--color-accent-2);
+  color: var(--color-canvas);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  border: 1px solid var(--color-accent-2);
+  border-radius: 0px;
+  transition: background-color 200ms, border-color 200ms, color 200ms;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-privalia-filled:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-canvas);
+}
+.btn-privalia-filled:disabled { opacity: 0.35; }
+
+/* Privalia Button: Outline (burgundy) */
+.btn-privalia-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 20px;
+  background-color: transparent;
+  color: var(--color-primary);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  border: 1px solid var(--color-primary);
+  border-radius: 0px;
+  transition: background-color 200ms, border-color 200ms, color 200ms;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-privalia-outline:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-canvas);
+}
+.btn-privalia-outline:disabled { opacity: 0.7; }
+
+/* Privalia Button: on dark background (outline white) */
+.btn-privalia-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 20px;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 0px;
+  transition: background-color 200ms, border-color 200ms, color 200ms;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-privalia-ghost:hover {
+  background-color: rgba(255,255,255,0.15);
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
 /* Keep consistent light theme colors even when OS is in dark mode */
@@ -34,7 +135,7 @@ html {
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   overscroll-behavior: none;
 }
 

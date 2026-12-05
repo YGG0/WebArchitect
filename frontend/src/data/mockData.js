@@ -2148,6 +2148,36 @@ export const SERVICES_DATA = [
             'Optimasi Tata Ruang Lebih Sehat & Terang',
             'Konsultasi Efisiensi Biaya Konstruksi'
         ]
+    },
+    {
+        id: 'srv-5',
+        slug: 'desain-lanskap-taman',
+        title: 'Desain Lanskap & Taman',
+        shortDesc: 'Penataan area outdoor, kolam renang, dan taman tropis yang menyatu harmonis dengan arsitektur bangunan.',
+        description: 'Menghadirkan ruang terbuka hijau yang asri, fungsional, dan bernilai estetika tinggi. Mencakup konsep hardscape, softscape, pencahayaan taman, serta integrasi area santai keluarga dan kolam renang.',
+        iconName: 'Trees',
+        image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80',
+        features: [
+            'Konsep Hardscape, Decking & Gazebo',
+            'Desain Kolam Renang & Water Feature',
+            'Pemilihan Vegetasi Iklim Tropis',
+            'Tata Pencahayaan & Drainase Taman'
+        ]
+    },
+    {
+        id: 'srv-6',
+        slug: 'pengawasan-konstruksi-pbg',
+        title: 'Pengawasan Berkala & Dokumen PBG',
+        shortDesc: 'Pendampingan teknis lapangan serta penyiapan berkas gambar standar perizinan PBG/IMB dan tender.',
+        description: 'Memastikan pelaksanaan konstruksi oleh kontraktor berjalan akurat sesuai gambar kerja, spesifikasi material, dan rencana anggaran biaya, sekaligus menyiapkan dokumen teknis untuk perizinan resmi.',
+        iconName: 'FileCheck2',
+        image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
+        features: [
+            'Kunjungan & Supervisi Progres Lapangan',
+            'Dokumen Teknis Standar Pengajuan PBG / IMB',
+            'Review Kualitas Material & Pekerjaan Kontraktor',
+            'Penyusunan BoQ & RAB Lengkap Siap Tender'
+        ]
     }
 ];
 export const TESTIMONIALS_DATA = [

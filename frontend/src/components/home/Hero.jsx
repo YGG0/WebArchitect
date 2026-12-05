@@ -20,54 +20,102 @@ export default function Hero() {
         : getWhatsAppUrl('Halo SPRIO Architect, saya ingin konsultasi desain arsitektur / interior impian saya.');
 
     return (
-      <section className="relative w-full h-[92vh] sm:h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-stone-950">
+      <section className="relative w-full h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-black">
+        {/* Background image with Privalia gradient overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src={settings.heroImage}
             alt={settings.heroTitle}
-            className="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.04] transition-transform duration-1000 ease-out hover:scale-105"
+            className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/60" />
+          {/* Privalia-style gradient: dark top → light middle → dark bottom */}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: 'linear-gradient(color(srgb 0 0 0 / 0.38) 0%, color(srgb 0 0 0 / 0.08) 40%, color(srgb 0 0 0 / 0.45) 100%)',
+              backgroundImage: 'linear-gradient(to bottom, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.08) 40%, rgba(0,0,0,0.45) 100%)'
+            }}
+          />
         </div>
 
-        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center justify-center space-y-4 sm:space-y-6">
-          <h1 className="font-script text-5xl sm:text-7xl lg:text-8xl text-[#d4af37] font-normal tracking-wide drop-shadow-lg select-none leading-tight">
+        {/* Content */}
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-12 text-center flex flex-col items-center justify-center gap-6">
+          {/* Eyebrow label — Privalia heading-xs style */}
+          <span style={{
+            fontFamily: 'Inter, sans-serif',
+            fontSize: '12px',
+            fontWeight: 500,
+            letterSpacing: '1.2px',
+            textTransform: 'uppercase',
+            color: 'rgba(255,255,255,0.75)'
+          }}>
+            Arsitektur &amp; Desain Interior
+          </span>
+
+          {/* Main title — Privalia display-lg style */}
+          <h1
+            className="font-serif text-white select-none"
+            style={{
+              fontSize: 'clamp(52px, 8vw, 130px)',
+              fontWeight: 500,
+              lineHeight: 0.95,
+              letterSpacing: '-0.65px',
+            }}
+          >
             {settings.heroTitle}
           </h1>
 
-          <p className="text-white/95 text-sm sm:text-lg lg:text-xl font-light tracking-[0.2em] uppercase max-w-3xl drop-shadow-md">
+          {/* Subtitle — Privalia body-lg-loose */}
+          <p style={{
+            fontFamily: 'Inter, sans-serif',
+            fontSize: '16px',
+            fontWeight: 300,
+            lineHeight: 1.6,
+            color: 'rgba(255,255,255,0.85)',
+            maxWidth: '560px',
+            letterSpacing: '0px',
+          }}>
             {settings.heroSubtitle}
           </p>
 
-          <div className="pt-6 flex flex-wrap items-center justify-center gap-4">
+          {/* CTA Buttons — Privalia sharp-corner style */}
+          <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
               href={waHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#229653] hover:bg-[#1e8349] text-white text-xs font-bold uppercase tracking-[0.2em] px-8 py-3.5 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
+              className="btn-privalia-filled"
             >
               <MessageCircle className="w-4 h-4" />
-              Chat WhatsApp
+              Konsultasi Gratis
             </a>
 
             <Link
               href="/portfolio"
-              className="inline-flex items-center gap-2 bg-black/40 hover:bg-black/60 text-white text-xs font-semibold uppercase tracking-[0.2em] px-8 py-3.5 rounded-full border border-white/30 backdrop-blur-sm transition-all duration-300 hover:border-white hover:scale-105"
+              className="btn-privalia-ghost"
             >
               Lihat Portofolio
             </Link>
           </div>
         </div>
 
+        {/* Scroll indicator */}
         <button
           onClick={scrollToContent}
           aria-label="Scroll ke Portofolio"
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-white/80 hover:text-white flex flex-col items-center gap-1.5 transition-all animate-bounce cursor-pointer"
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 cursor-pointer group"
         >
-          <span className="text-[10px] tracking-[0.25em] uppercase font-light text-stone-300">
-            Scroll Down
+          <span style={{
+            fontFamily: 'Inter, sans-serif',
+            fontSize: '11px',
+            fontWeight: 400,
+            letterSpacing: '1.56px',
+            textTransform: 'uppercase',
+            color: 'rgba(255,255,255,0.6)',
+          }}>
+            Scroll
           </span>
-          <ChevronDown className="w-5 h-5 text-[#d4af37]" />
+          <ChevronDown className="w-4 h-4 text-white/60 group-hover:text-white animate-bounce transition-colors" />
         </button>
       </section>
     );

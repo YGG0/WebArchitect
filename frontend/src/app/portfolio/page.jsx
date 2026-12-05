@@ -104,18 +104,20 @@ export default function PortfolioPage() {
 
       <main className="flex-1">
         {/* Full-width Hero Banner with Image */}
-        <section className="relative w-full h-[45vh] min-h-[340px] flex items-center justify-center overflow-hidden bg-stone-950 text-white pt-24 pb-12">
-          {/* Background Architectural Photo */}
+        <section className="relative w-full h-[55vh] min-h-[420px] flex items-center justify-center overflow-hidden bg-black text-white pt-24 pb-12">
           <div className="absolute inset-0 z-0">
-            <img src={settings.portfolioBannerImage} alt="Portofolio Arsitektur" className="w-full h-full object-cover object-center filter brightness-[0.55] contrast-[1.05]"/>
-            <div className="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent"/>
+            <img src={settings.portfolioBannerImage} alt="Portofolio Arsitektur" className="w-full h-full object-cover object-center"/>
+            <div className="absolute inset-0" style={{backgroundImage:'linear-gradient(to bottom, rgba(0,0,0,0.38) 0%, rgba(0,0,0,0.08) 40%, rgba(0,0,0,0.5) 100%)'}}/>
           </div>
 
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-4 drop-shadow-md">
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 text-center">
+            <span style={{display:'block', fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', color:'rgba(255,255,255,0.65)', marginBottom:'16px'}}>
+              SPRIO Architect &amp; Interior
+            </span>
+            <h1 className="font-serif text-white mb-5" style={{fontSize:'clamp(44px, 7vw, 100px)', fontWeight:500, lineHeight:0.95, letterSpacing:'-0.65px'}}>
               {settings.portfolioTitle}
             </h1>
-            <p className="text-stone-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-light drop-shadow">
+            <p style={{fontFamily:'Inter,sans-serif', fontSize:'16px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.75)', maxWidth:'520px', margin:'0 auto'}}>
               {settings.portfolioDesc}
             </p>
           </div>

@@ -24,7 +24,7 @@ export default function ServicesSection() {
 
         {/* 4 Grid Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {SERVICES_DATA.map((srv) => (<div key={srv.id} className="bg-white rounded-sm border border-stone-200 p-7 flex flex-col justify-between hover:shadow-xl hover:border-amber-400/50 transition-all duration-300 group">
+          {SERVICES_DATA.slice(0, 4).map((srv) => (<div key={srv.id} className="bg-white rounded-sm border border-stone-200 p-7 flex flex-col justify-between hover:shadow-xl hover:border-amber-400/50 transition-all duration-300 group">
               <div>
                 {/* Icon Box */}
                 <div className="w-14 h-14 rounded-sm bg-stone-900 text-amber-500 group-hover:bg-amber-600 group-hover:text-white flex items-center justify-center transition-all duration-300 mb-6 shadow-sm">
