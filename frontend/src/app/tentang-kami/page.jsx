@@ -436,25 +436,22 @@ export default function AboutPage() {
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div className="p-8 space-y-4 flex flex-col justify-between" style={{background:'#242424', border:'1px solid rgba(184, 151, 104, 0.35)', borderRadius:'12px'}}>
-                <div className="space-y-4">
-                  <span style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:600, letterSpacing:'1.2px', textTransform:'uppercase', color:'#B89768'}}>
-                    01 • Materi Cetak Eksklusif
-                  </span>
-                  <h3 className="font-serif text-white" style={{fontSize:'26px', fontWeight:500, lineHeight:1.25}}>
-                    Perangkat Presentasi Klien
-                  </h3>
-                  <div style={{width:'40px', height:'1px', background:'#B89768'}}/>
-                  <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.7, color:'var(--color-body)'}}>
-                    Penerapan teknik emboss dan hot-foil stamping emas sampanye di atas kertas katun bertekstur gading untuk buku portofolio proyek (hardcover), kartu nama eksekutif, serta plakat sampel material logam perunggu gelap.
-                  </p>
-                </div>
-                <div className="pt-4 flex flex-wrap gap-2">
-                  {['Buku Portofolio Hardcover', 'Kartu Nama Eksekutif', 'Plakat Sampel Material'].map((tag) => (
-                    <span key={tag} className="px-3 py-1.5" style={{fontFamily:'Inter,sans-serif', fontSize:'11px', color:'#B89768', background:'rgba(184,151,104,0.1)', border:'1px solid rgba(184,151,104,0.3)'}}>
-                      {tag}
+              <div className="overflow-hidden flex flex-col justify-between" style={{background:'#242424', border:'1px solid rgba(184, 151, 104, 0.35)', borderRadius:'12px'}}>
+                <div>
+                  <div className="aspect-[16/10] w-full overflow-hidden">
+                    <img src="/presentasi-serius.jpg" alt="Perangkat Presentasi Klien SERIUS DESIGN" className="w-full h-full object-cover"/>
+                  </div>
+                  <div className="p-8 space-y-3">
+                    <span style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:600, letterSpacing:'1.2px', textTransform:'uppercase', color:'#B89768'}}>
+                      01 • Materi Cetak Eksklusif
                     </span>
-                  ))}
+                    <h3 className="font-serif text-white" style={{fontSize:'24px', fontWeight:500, lineHeight:1.25}}>
+                      Perangkat Presentasi Klien
+                    </h3>
+                    <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.7, color:'var(--color-body)'}}>
+                      Penerapan teknik emboss dan hot-foil stamping emas sampanye di atas kertas katun bertekstur gading untuk buku portofolio proyek (hardcover), kartu nama eksekutif, serta plakat sampel material logam perunggu gelap.
+                    </p>
+                  </div>
                 </div>
               </div>
 
