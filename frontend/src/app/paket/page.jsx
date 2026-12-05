@@ -27,7 +27,7 @@ export default function PaketPage() {
             a: 'Tentu saja! Lebih dari 60% klien kami berasal dari berbagai kota di Indonesia (Jakarta, Bali, Surabaya, Medan, Balikpapan, Makassar, dll). Kami menjalankan konsultasi secara rutin melalui video conference (Zoom / Google Meet) serta pengiriman progress desain berkala via grup WhatsApp khusus proyek Anda.'
         }
     ];
-    return (<div className="min-h-screen flex flex-col bg-stone-50">
+    return (<div className="min-h-screen flex flex-col bg-[#1e1e1e] text-[#f5f5f5]">
       <Navbar />
 
       <main className="flex-1">
@@ -40,12 +40,12 @@ export default function PaketPage() {
 
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 text-center">
             <span style={{display:'block', fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', color:'rgba(255,255,255,0.65)', marginBottom:'16px'}}>
-              SPRIO Architect &amp; Interior
+              SERIUS DESIGN • Studio Arsitektur &amp; Interior
             </span>
             <h1 className="font-serif text-white mb-4" style={{fontSize:'clamp(40px, 6vw, 80px)', fontWeight:500, lineHeight:0.95, letterSpacing:'-0.65px'}}>
               {settings.paketTitle}
             </h1>
-            <div style={{width:'48px', height:'1px', background:'var(--color-accent-2)', margin:'0 auto 20px'}}/>
+            <div style={{width:'48px', height:'1px', background:'#B89768', margin:'0 auto 20px'}}/>
             <p style={{fontFamily:'Inter,sans-serif', fontSize:'16px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.8)', maxWidth:'560px', margin:'0 auto'}}>
               {settings.paketDesc}
             </p>
@@ -58,8 +58,8 @@ export default function PaketPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
               {PACKAGES_DATA.map((pkg, pIdx) => (<ScrollReveal key={pkg.id} animation="fade-up" delay={pIdx * 120} duration={750} className="h-full">
                   <div className={`relative p-8 flex flex-col justify-between h-full transition-all duration-300 ${pkg.highlight
-                ? 'bg-[#1a1a1a] text-white border-2 border-[#64000D] shadow-2xl lg:-translate-y-2'
-                : 'bg-white text-[#333333] border border-[#E5E5E5] hover:shadow-xl'}`}
+                ? 'bg-[#1a1a1a] text-white border-2 border-[#B89768] shadow-2xl lg:-translate-y-2'
+                : 'bg-[#2a2a2a] text-white border border-white/10 hover:border-[#B89768]/50 hover:shadow-xl'}`}
                     style={{borderRadius: 0}}>
                     {/* Badge */}
                     {pkg.badge && (<div className="absolute -top-3.5 left-1/2 -translate-x-1/2 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 shadow-md"
@@ -81,7 +81,7 @@ export default function PaketPage() {
                         <span style={{fontFamily:'Inter,sans-serif', fontSize:'11px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', display:'block', marginBottom:'6px', color: pkg.highlight ? 'rgba(255,255,255,0.5)' : 'var(--color-muted)'}}>
                           Estimasi Biaya
                         </span>
-                        <span className="font-serif" style={{fontSize:'28px', fontWeight:500, color: pkg.highlight ? 'var(--color-accent-2)' : 'var(--color-ink)'}}>
+                        <span className="font-serif" style={{fontSize:'28px', fontWeight:500, color: pkg.highlight ? '#B89768' : 'var(--color-ink)'}}>
                           {pkg.priceLabel}
                         </span>
                       </div>
@@ -93,10 +93,10 @@ export default function PaketPage() {
                         </span>
                         {pkg.coverage.map((item, idx) => (<div key={idx} className="flex items-start gap-2.5" style={{fontSize:'13px'}}>
                             <div className="w-4 h-4 flex items-center justify-center shrink-0 mt-0.5" style={{
-                              background: pkg.highlight ? 'rgba(100,0,13,0.3)' : 'rgba(100,0,13,0.08)',
+                              background: 'rgba(184,151,104,0.18)',
                               borderRadius: 0
                             }}>
-                              <Check className="w-3 h-3" style={{color:'var(--color-primary)'}}/>
+                              <Check className="w-3 h-3" style={{color:'#B89768'}}/>
                             </div>
                             <span style={{color: pkg.highlight ? 'rgba(255,255,255,0.75)' : 'var(--color-body)'}}>
                               {item}
@@ -123,29 +123,29 @@ export default function PaketPage() {
                 </ScrollReveal>))}
             </div>
 
-            {/* COMPARISON TABLE (Emporio Style) */}
-            <div className="bg-white rounded-sm p-8 sm:p-12 border border-stone-200 shadow-sm mb-20 overflow-x-auto">
+            {/* COMPARISON TABLE */}
+            <div className="bg-[#2a2a2a] rounded-sm p-8 sm:p-12 border border-white/10 shadow-sm mb-20 overflow-x-auto text-white">
               <div className="text-center max-w-2xl mx-auto mb-10">
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mt-1 mb-2">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1 mb-2">
                   Tabel Perbandingan Fitur Paket
                 </h2>
-                <p className="text-xs sm:text-sm text-stone-500">
+                <p className="text-xs sm:text-sm text-stone-300">
                   Lihat rincian dokumen dan output yang Anda dapatkan di setiap paket desain arsitektur
                 </p>
               </div>
 
               <table className="w-full text-left text-xs border-collapse">
                 <thead>
-                  <tr className="border-b-2 border-stone-200 bg-stone-50">
-                    <th className="py-4 px-4 font-serif font-bold text-stone-900 text-sm">Output & Fasilitas Desain</th>
-                    <th className="py-4 px-3 text-center font-bold text-stone-700">Starter</th>
-                    <th className="py-4 px-3 text-center font-bold text-stone-700">Basic</th>
-                    <th className="py-4 px-3 text-center font-bold text-amber-700 bg-amber-50">Standard</th>
-                    <th className="py-4 px-3 text-center font-bold text-stone-700">Premium</th>
-                    <th className="py-4 px-3 text-center font-bold text-stone-700">Interior</th>
+                  <tr className="border-b-2 border-white/15 bg-[#1e1e1e]">
+                    <th className="py-4 px-4 font-serif font-bold text-white text-sm">Output &amp; Fasilitas Desain</th>
+                    <th className="py-4 px-3 text-center font-bold text-stone-200">Starter</th>
+                    <th className="py-4 px-3 text-center font-bold text-stone-200">Basic</th>
+                    <th className="py-4 px-3 text-center font-bold text-[#B89768] bg-[#64000D]/30">Standard</th>
+                    <th className="py-4 px-3 text-center font-bold text-stone-200">Premium</th>
+                    <th className="py-4 px-3 text-center font-bold text-stone-200">Interior</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-stone-100">
+                <tbody className="divide-y divide-white/10 text-stone-200">
                   <tr>
                     <td className="py-3.5 px-4 font-medium text-stone-800">Gambar Denah Tata Ruang 2D</td>
                     <td className="py-3.5 px-3 text-center text-emerald-600 font-bold">✓</td>
@@ -237,21 +237,21 @@ export default function PaketPage() {
             {/* FAQ Section */}
             <div className="max-w-4xl mx-auto mb-20">
               <div className="text-center mb-10">
-                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mt-1 mb-2">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1 mb-2">
                   Pertanyaan Seputar Pemesanan Paket
                 </h2>
-                <p className="text-xs sm:text-sm text-stone-500">
+                <p className="text-xs sm:text-sm text-stone-300">
                   Semua yang perlu Anda ketahui mengenai alur kerja dan garansi layanan kami
                 </p>
               </div>
 
               <div className="space-y-4">
-                {faqs.map((faq, i) => (<div key={i} className="bg-white rounded-sm p-6 border border-stone-200">
-                    <h3 className="font-serif font-bold text-stone-900 text-sm mb-2 flex items-center gap-2">
-                      <HelpCircle className="w-4 h-4 text-amber-600 shrink-0"/>
+                {faqs.map((faq, i) => (<div key={i} className="bg-[#2a2a2a] rounded-sm p-6 border border-white/10">
+                    <h3 className="font-serif font-bold text-white text-sm mb-2 flex items-center gap-2">
+                      <HelpCircle className="w-4 h-4 text-[#B89768] shrink-0"/>
                       {faq.q}
                     </h3>
-                    <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pl-6">
+                    <p className="text-xs sm:text-sm text-stone-300 leading-relaxed pl-6">
                       {faq.a}
                     </p>
                   </div>))}

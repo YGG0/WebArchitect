@@ -49,51 +49,51 @@ export default function ConsultationSection() {
             setIsSubmitting(false);
         }
     };
-    return (<section id="konsultasi" className="py-24 bg-stone-100 border-t border-stone-200">
+    return (<section id="konsultasi" className="py-24 bg-[#262626] border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Left Column: Context & Contact info */}
           <div className="lg:col-span-5 space-y-6">
             <div>
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2">
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
                 Konsultasikan Ide Desain Anda Bersama Arsitek Ahli
               </h2>
-              <div className="w-16 h-1 bg-amber-500 mt-4 rounded-full"/>
+              <div className="w-16 h-1 bg-[#B89768] mt-4 rounded-full"/>
             </div>
 
-            <p className="text-stone-600 text-sm leading-relaxed">
+            <p className="text-stone-300 text-sm leading-relaxed">
               Tim arsitek kami siap membantu membedah potensi lahan, merancang layout ruang yang fungsional, serta memberikan estimasi biaya terencana. Isi formulir ini untuk mendapatkan sesi konsultasi awal gratis.
             </p>
 
-            <div className="space-y-4 pt-4 border-t border-stone-200">
-              <div className="flex items-center gap-3 text-sm text-stone-700">
-                <div className="w-9 h-9 rounded-xs bg-stone-900 text-emerald-400 flex items-center justify-center shrink-0">
+            <div className="space-y-4 pt-4 border-t border-white/10">
+              <div className="flex items-center gap-3 text-sm text-stone-200">
+                <div className="w-9 h-9 bg-[#B89768]/10 border border-[#B89768]/50 text-[#B89768] flex items-center justify-center shrink-0">
                   <Phone className="w-4 h-4"/>
                 </div>
                 <div>
-                  <div className="font-bold text-stone-900">Hotline WhatsApp (Resmi)</div>
-                  <a href="https://wa.me/6287872008510" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-semibold text-xs hover:underline">
+                  <div className="font-bold text-white">Hotline WhatsApp (Resmi)</div>
+                  <a href="https://wa.me/6287872008510" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-semibold text-xs hover:underline">
                     +62 878-7200-8510 (Respon Cepat)
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-center gap-3 text-sm text-stone-700">
-                <div className="w-9 h-9 rounded-xs bg-stone-900 text-amber-500 flex items-center justify-center shrink-0">
+              <div className="flex items-center gap-3 text-sm text-stone-200">
+                <div className="w-9 h-9 bg-[#B89768]/10 border border-[#B89768]/50 text-[#B89768] flex items-center justify-center shrink-0">
                   <Mail className="w-4 h-4"/>
                 </div>
                 <div>
-                  <div className="font-bold text-stone-900">Email Resmi Studio</div>
-                  <div className="text-stone-500 text-xs">studio@sprioarchitect.com</div>
+                  <div className="font-bold text-white">Email Resmi Studio</div>
+                  <div className="text-stone-300 text-xs">studio@seriusdesign.id</div>
                 </div>
               </div>
 
-              <div className="flex items-center gap-3 text-sm text-stone-700">
-                <div className="w-9 h-9 rounded-xs bg-stone-900 text-amber-500 flex items-center justify-center shrink-0">
+              <div className="flex items-center gap-3 text-sm text-stone-200">
+                <div className="w-9 h-9 bg-[#B89768]/10 border border-[#B89768]/50 text-[#B89768] flex items-center justify-center shrink-0">
                   <Clock className="w-4 h-4"/>
                 </div>
                 <div>
-                  <div className="font-bold text-stone-900">Waktu Respon</div>
+                  <div className="font-bold text-white">Waktu Respon</div>
                   <div className="text-stone-500 text-xs">Maksimal 1 x 24 Jam Kerja</div>
                 </div>
               </div>

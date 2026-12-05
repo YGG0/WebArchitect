@@ -69,7 +69,7 @@ export default function PackageDetailClient({ pkg }) {
     const [openFaq, setOpenFaq] = useState(0);
 
     return (
-      <div className="min-h-screen flex flex-col bg-white">
+      <div className="min-h-screen flex flex-col bg-[#1e1e1e] text-[#f5f5f5]">
         <Navbar />
 
         <main className="flex-1">
@@ -99,13 +99,13 @@ export default function PackageDetailClient({ pkg }) {
                   textTransform: 'uppercase',
                 }}
               >
-                Paket Desain • SPRIO Architect
+                Paket Desain • SERIUS DESIGN
               </span>
             </div>
           </section>
 
           {/* Hero Section of Package */}
-          <section className="relative bg-white py-16 lg:py-20" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
+          <section className="relative bg-[#1e1e1e] py-16 lg:py-20" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
             <div className="max-w-7xl mx-auto px-4 sm:px-12">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
                 {/* Left Column: Title, Target User & Overview */}
@@ -118,7 +118,7 @@ export default function PackageDetailClient({ pkg }) {
                         fontWeight: 500,
                         letterSpacing: '1.2px',
                         textTransform: 'uppercase',
-                        color: 'var(--color-primary)',
+                        color: '#B89768',
                         display: 'block',
                         marginBottom: '12px',
                       }}
@@ -130,7 +130,7 @@ export default function PackageDetailClient({ pkg }) {
                       <span
                         className="inline-block text-white font-semibold uppercase px-3.5 py-1 mb-4"
                         style={{
-                          background: 'var(--color-accent-2)',
+                          background: '#B89768',
                           borderRadius: 0,
                           letterSpacing: '1.3px',
                           fontSize: '11px',
@@ -185,7 +185,7 @@ export default function PackageDetailClient({ pkg }) {
                           fontWeight: 600,
                           letterSpacing: '1.2px',
                           textTransform: 'uppercase',
-                          color: 'var(--color-primary)',
+                          color: '#B89768',
                           display: 'flex',
                           alignItems: 'center',
                           gap: '8px',
@@ -255,13 +255,13 @@ export default function PackageDetailClient({ pkg }) {
                             key={idx}
                             className="flex items-start gap-2.5 p-3"
                             style={{
-                              background: '#FAFAFA',
+                              background: '#2a2a2a',
                               border: '1px solid var(--color-hairline)',
                               fontSize: '13px',
                               color: 'var(--color-body)',
                             }}
                           >
-                            <Check className="w-4 h-4 shrink-0 mt-0.5" style={{ color: 'var(--color-primary)' }} />
+                            <Check className="w-4 h-4 shrink-0 mt-0.5" style={{ color: '#B89768' }} />
                             <span>{item}</span>
                           </div>
                         ))}
@@ -319,7 +319,7 @@ export default function PackageDetailClient({ pkg }) {
                         </span>
                         {pkg.coverage.slice(0, 5).map((cov, idx) => (
                           <div key={idx} className="flex items-start gap-2.5" style={{ fontSize: '13px', color: 'rgba(255,255,255,0.85)' }}>
-                            <Check className="w-4 h-4 shrink-0 mt-0.5" style={{ color: 'var(--color-accent-2)' }} />
+                            <Check className="w-4 h-4 shrink-0 mt-0.5" style={{ color: '#B89768' }} />
                             <span>{cov}</span>
                           </div>
                         ))}
@@ -363,12 +363,12 @@ export default function PackageDetailClient({ pkg }) {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
                 >
-                  Standar Layanan SPRIO
+                  Standar Layanan SERIUS DESIGN
                 </span>
                 <h2
                   className="font-serif"
@@ -378,7 +378,7 @@ export default function PackageDetailClient({ pkg }) {
                 </h2>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0" style={{ border: '1px solid var(--color-hairline)', background: '#FFFFFF' }}>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0" style={{ border: '1px solid var(--color-hairline)', background: '#1e1e1e' }}>
                 {PACKAGE_GUARANTEES.map((g, idx) => (
                   <div
                     key={idx}
@@ -386,8 +386,8 @@ export default function PackageDetailClient({ pkg }) {
                     style={{ borderRight: idx < 3 ? '1px solid var(--color-hairline)' : 'none', borderRadius: 0 }}
                   >
                     <div
-                      className="w-11 h-11 flex items-center justify-center text-white"
-                      style={{ background: 'var(--color-primary)', borderRadius: 0 }}
+                      className="w-11 h-11 flex items-center justify-center"
+                      style={{ background: 'rgba(184, 151, 104, 0.1)', border: '1px solid rgba(184, 151, 104, 0.5)', color: '#B89768', borderRadius: 0 }}
                     >
                       {g.icon}
                     </div>
@@ -405,7 +405,7 @@ export default function PackageDetailClient({ pkg }) {
 
           {/* Detailed Deliverables: Apa Saja Jasa & Berkas Yang Didapatkan */}
           {pkg.deliverables && (
-            <section className="py-24 bg-white" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
+            <section className="py-24 bg-[#1e1e1e]" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
               <div className="max-w-7xl mx-auto px-4 sm:px-12">
                 <ScrollReveal animation="fade-up">
                   <div className="text-center max-w-2xl mx-auto mb-16">
@@ -416,7 +416,7 @@ export default function PackageDetailClient({ pkg }) {
                         fontWeight: 500,
                         letterSpacing: '1.2px',
                         textTransform: 'uppercase',
-                        color: 'var(--color-primary)',
+                        color: '#B89768',
                         display: 'block',
                         marginBottom: '10px',
                       }}
@@ -445,8 +445,8 @@ export default function PackageDetailClient({ pkg }) {
                       >
                         <div>
                           <div
-                            className="w-11 h-11 text-white flex items-center justify-center mb-6"
-                            style={{ background: 'var(--color-primary)', borderRadius: 0 }}
+                            className="w-11 h-11 flex items-center justify-center mb-6"
+                            style={{ background: 'rgba(184, 151, 104, 0.1)', border: '1px solid rgba(184, 151, 104, 0.5)', color: '#B89768', borderRadius: 0 }}
                           >
                             <FileCheck2 className="w-5 h-5" />
                           </div>
@@ -468,7 +468,7 @@ export default function PackageDetailClient({ pkg }) {
                                 className="flex items-start gap-2.5"
                                 style={{ fontFamily: 'Inter, sans-serif', fontSize: '14px', lineHeight: 1.55, color: 'var(--color-body)' }}
                               >
-                                <Check className="w-4 h-4 shrink-0 mt-1" style={{ color: 'var(--color-primary)' }} />
+                                <Check className="w-4 h-4 shrink-0 mt-1" style={{ color: '#B89768' }} />
                                 <span>{item}</span>
                               </li>
                             ))}
@@ -495,7 +495,7 @@ export default function PackageDetailClient({ pkg }) {
                         fontWeight: 500,
                         letterSpacing: '1.2px',
                         textTransform: 'uppercase',
-                        color: 'var(--color-primary)',
+                        color: '#B89768',
                         display: 'block',
                         marginBottom: '10px',
                       }}
@@ -519,11 +519,11 @@ export default function PackageDetailClient({ pkg }) {
                   {pkg.processSteps.map((step, sIdx) => (
                     <ScrollReveal key={sIdx} animation="fade-up" delay={sIdx * 80}>
                       <div
-                        className="bg-white p-7 relative h-full flex flex-col justify-between"
+                        className="bg-[#1e1e1e] p-7 relative h-full flex flex-col justify-between"
                         style={{ border: '1px solid var(--color-hairline)', borderRadius: 0 }}
                       >
                         <div>
-                          <div className="font-serif mb-3" style={{ fontSize: '36px', fontWeight: 500, lineHeight: 1, color: 'var(--color-primary)' }}>
+                          <div className="font-serif mb-3" style={{ fontSize: '36px', fontWeight: 500, lineHeight: 1, color: '#B89768' }}>
                             0{sIdx + 1}
                           </div>
                           <h4
@@ -574,7 +574,7 @@ export default function PackageDetailClient({ pkg }) {
                   <h3 className="font-serif text-white" style={{ fontSize: 'clamp(28px, 3.5vw, 38px)', fontWeight: 500, lineHeight: 1.15 }}>
                     Format Penyerahan Dokumen Kepada Anda
                   </h3>
-                  <div className="mx-auto mt-4 mb-8" style={{ width: '48px', height: '1px', background: 'var(--color-accent-2)' }} />
+                  <div className="mx-auto mt-4 mb-8" style={{ width: '48px', height: '1px', background: '#B89768' }} />
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl mx-auto text-left">
                     {pkg.sampleIncludes.map((inc, i) => (
@@ -583,7 +583,7 @@ export default function PackageDetailClient({ pkg }) {
                         className="flex items-center gap-3 p-5"
                         style={{ background: 'rgba(0,0,0,0.22)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 0 }}
                       >
-                        <ShieldCheck className="w-5 h-5 shrink-0" style={{ color: 'var(--color-accent-2)' }} />
+                        <ShieldCheck className="w-5 h-5 shrink-0" style={{ color: '#B89768' }} />
                         <span style={{ fontFamily: 'Inter, sans-serif', fontSize: '14px', color: 'rgba(255,255,255,0.9)' }}>{inc}</span>
                       </div>
                     ))}
@@ -606,7 +606,7 @@ export default function PackageDetailClient({ pkg }) {
           )}
 
           {/* FAQ Seputar Paket */}
-          <section className="py-24 bg-white" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
+          <section className="py-24 bg-[#1e1e1e]" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
             <div className="max-w-4xl mx-auto px-4 sm:px-12">
               <div className="text-center mb-14">
                 <span
@@ -616,7 +616,7 @@ export default function PackageDetailClient({ pkg }) {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
@@ -642,7 +642,7 @@ export default function PackageDetailClient({ pkg }) {
                           {faq.q}
                         </span>
                         {isOpen ? (
-                          <ChevronUp className="w-4 h-4 shrink-0" style={{ color: 'var(--color-primary)' }} />
+                          <ChevronUp className="w-4 h-4 shrink-0" style={{ color: '#B89768' }} />
                         ) : (
                           <ChevronDown className="w-4 h-4 shrink-0" style={{ color: 'var(--color-muted)' }} />
                         )}
@@ -672,7 +672,7 @@ export default function PackageDetailClient({ pkg }) {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
@@ -691,7 +691,7 @@ export default function PackageDetailClient({ pkg }) {
                 {otherPackages.slice(0, 3).map((other) => (
                   <div
                     key={other.id}
-                    className="bg-white p-8 flex flex-col justify-between transition-colors"
+                    className="bg-[#1e1e1e] p-8 flex flex-col justify-between transition-colors"
                     style={{ border: '1px solid var(--color-hairline)', borderRadius: 0 }}
                   >
                     <div>
@@ -701,7 +701,7 @@ export default function PackageDetailClient({ pkg }) {
                       <p style={{ fontFamily: 'Inter, sans-serif', fontSize: '13px', color: 'var(--color-muted)', marginTop: '6px', marginBottom: '16px' }}>
                         {other.tagline}
                       </p>
-                      <div className="font-serif mb-6" style={{ fontSize: '22px', fontWeight: 500, color: 'var(--color-primary)' }}>
+                      <div className="font-serif mb-6" style={{ fontSize: '22px', fontWeight: 500, color: '#B89768' }}>
                         {other.priceLabel}
                       </div>
                     </div>

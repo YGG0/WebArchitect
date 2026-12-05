@@ -2,20 +2,19 @@ import FloatingWhatsApp from '@/components/layout/FloatingWhatsApp';
 import './globals.css';
 
 export const metadata = {
-    title: 'SPRIO Architect & Interior | Jasa Desain Arsitektur Rumah Mewah & Villa',
-    description: 'Biro konsultan arsitektur dan desain interior terkemuka di Indonesia. Menghadirkan desain rumah modern tropis, klasik mewah, mediterania, dan villa dengan visualisasi 3D realistis dan gambar kerja lengkap.',
+    title: 'SERIUS DESIGN | Studio Arsitektur, Desain Rumah, Interior & Bangunan',
+    description: 'Studio Arsitektur, Desain Rumah, Interior & Konstruksi Bangunan. Menyatukan ketegasan struktur arsitektur dengan kehangatan ruang interior yang berkelas dan abadi.',
     keywords: [
+        'serius design',
         'jasa arsitek rumah mewah',
         'desain rumah modern tropis',
-        'desain villa bali',
-        'arsitek indonesia',
-        'emporio architect referensi',
         'desain interior rumah',
-        'biro arsitek jakarta surabaya bali'
+        'arsitektur dan konstruksi bangunan',
+        'biro arsitek indonesia'
     ],
     openGraph: {
-        title: 'SPRIO Architect & Interior - Mahakarya Desain Arsitektur',
-        description: 'Jasa desain arsitektur dan interior rumah tinggal mewah, villa, dan bangunan komersial.',
+        title: 'SERIUS DESIGN - Studio Arsitektur, Desain Rumah, Interior & Bangunan',
+        description: 'Menyatukan ketegasan struktur arsitektur dengan kehangatan ruang interior yang berkelas dan abadi.',
         images: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'],
     },
 };
@@ -31,7 +30,7 @@ export default function RootLayout({ children }) {
             rel="stylesheet"
           />
         </head>
-        <body suppressHydrationWarning className="min-h-full flex flex-col font-sans bg-white text-[#333333] selection:bg-[#64000D] selection:text-white">
+        <body suppressHydrationWarning className="min-h-full flex flex-col font-sans bg-[#1e1e1e] text-[#f5f5f5] selection:bg-[#64000D] selection:text-white">
           {children}
           <FloatingWhatsApp />
         </body>

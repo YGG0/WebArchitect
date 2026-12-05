@@ -2,8 +2,8 @@
 import { useState, useEffect } from 'react';
 
 export const DEFAULT_SITE_SETTINGS = {
-  heroTitle: 'Architecture Design',
-  heroSubtitle: 'Your Partner in Perfect Architecture & Interior Creation',
+  heroTitle: 'SERIUS DESIGN',
+  heroSubtitle: 'Menyatukan ketegasan struktur arsitektur dengan kehangatan ruang interior yang berkelas dan abadi.',
   heroImage: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=2200&q=90',
   homePortfolioTitle: 'Karya Desain Arsitektur Unggulan',
   homePortfolioDesc: 'Eksplorasi portofolio pilihan kami yang dirancang berdasarkan kategori spesialisasi arsitektur dan interior.',
@@ -20,13 +20,13 @@ export const DEFAULT_SITE_SETTINGS = {
   paketDesc: 'Temukan paket rancang bangun yang dirancang proporsional sesuai luas dan kebutuhan proyek Anda. Terintegrasi langsung dengan WhatsApp tim arsitek kami untuk konsultasi dan pemesanan instan.',
   paketBannerImage: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85',
 
-  tentangTitle: 'Tentang SPRIO Architect & Interior',
-  tentangDesc: 'Mendedikasikan diri selama lebih dari 15 tahun dalam menciptakan karya arsitektur hunian yang memadukan keindahan proporsi klasik dan kemurnian desain modern tropis.',
-  tentangHeadline: 'Arsitektur Bukan Sekadar Bangunan, Melainkan Ruang Jiwa & Kehidupan',
-  tentangBody1: 'Berdiri sejak tahun 2009, SPRIO Architect berkembang menjadi salah satu biro perancang arsitektur premium di Indonesia. Kami percaya bahwa setiap keluarga memiliki kebiasaan, ritme kehidupan, dan cita rasa estetika yang unik.',
-  tentangBody2: 'Oleh karena itu, setiap garis desain yang kami torehkan selalu diawali dengan pemahaman mendalam atas kepribadian pemilik rumah, analisis orientasi matahari, serta sirkulasi angin alami tropis Indonesia.',
+  tentangTitle: 'Tentang SERIUS DESIGN',
+  tentangDesc: 'Studio Arsitektur, Desain Rumah, Interior & Konstruksi Bangunan yang mengedepankan ketelitian desain, kesederhanaan berkelas, dan presisi teknis.',
+  tentangHeadline: 'Latar Belakang & Konsep Desain',
+  tentangBody1: 'Sebagai perusahaan yang bergerak di bidang desain rumah, desain interior, dan bangunan, SERIUS DESIGN membutuhkan identitas visual dan arah strategis yang memancarkan kredibilitas teknis sekaligus kepekaan estetika tingkat tinggi. Nama \'SERIUS\' merepresentasikan komitmen penuh, ketelitian pengerjaan, dan profesionalisme tanpa kompromi dalam mewujudkan ruang impian klien.',
+  tentangBody2: 'Pendekatan desain logo ini menggabungkan bentuk geometris arsitektural yang presisi dengan monogram inisial \'S\' dan \'D\' yang tersirat secara halus. Identitas visual tersebut berakar langsung pada visi, misi, dan nilai kerja perusahaan.',
   tentangBannerImage: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2200&q=85',
-  tentangSideImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+  tentangSideImage: '/studio-serius.jpg',
 
   kontakTitle: 'Contact Us',
   kontakSubtitle: 'Your Partner in Perfect Architecture & Interior Creation',

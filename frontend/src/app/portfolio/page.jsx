@@ -99,7 +99,7 @@ export default function PortfolioPage() {
             return b.year - a.year || b.title.localeCompare(a.title);
         });
     }, [allProjects, filter, sortBy]);
-    return (<div className="min-h-screen flex flex-col bg-stone-50">
+    return (<div className="min-h-screen flex flex-col bg-[#1e1e1e] text-[#f5f5f5]">
       <Navbar />
 
       <main className="flex-1">
@@ -112,7 +112,7 @@ export default function PortfolioPage() {
 
           <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-12 text-center">
             <span style={{display:'block', fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:500, letterSpacing:'1.2px', textTransform:'uppercase', color:'rgba(255,255,255,0.65)', marginBottom:'16px'}}>
-              SPRIO Architect &amp; Interior
+              SERIUS DESIGN • Studio Arsitektur &amp; Interior
             </span>
             <h1 className="font-serif text-white mb-5" style={{fontSize:'clamp(44px, 7vw, 100px)', fontWeight:500, lineHeight:0.95, letterSpacing:'-0.65px'}}>
               {settings.portfolioTitle}
@@ -124,14 +124,14 @@ export default function PortfolioPage() {
         </section>
 
         {/* Filter & Sort Section */}
-        <section className="pt-10 pb-4 bg-stone-50">
+        <section className="pt-10 pb-4 bg-[#1e1e1e]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <PortfolioFilter filter={filter} onChange={setFilter} totalResults={filteredProjects.length} sortBy={sortBy} onSortChange={setSortBy}/>
           </div>
         </section>
 
-        {/* Full-bleed Photo Grid Section (ZERO GAP, BIG PHOTOS, 30 ITEMS) */}
-        <section className="pb-24 bg-stone-50">
+        {/* Full-bleed Photo Grid Section */}
+        <section className="pb-24 bg-[#1e1e1e]">
           {filteredProjects.length > 0 ? (<div className="w-full max-w-[1920px] mx-auto px-0">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0">
                 {filteredProjects.map((project, idx) => (<ScrollReveal key={project.id} animation="fade-up" delay={(idx % 6) * 90} duration={700}>

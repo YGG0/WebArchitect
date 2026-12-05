@@ -1,8 +1,9 @@
 'use client';
 import React from 'react';
 import Link from 'next/link';
-import { Building2, Phone, Mail, MapPin, ArrowRight, ShieldCheck, Globe } from 'lucide-react';
+import { Phone, Mail, MapPin, ArrowRight, ShieldCheck, Globe } from 'lucide-react';
 import { useSiteSettings } from '@/lib/useSiteSettings';
+import SeriusLogo from '@/components/common/SeriusLogo';
 export default function Footer() {
     const settings = useSiteSettings();
     const phonesList = settings.phones?.length ? settings.phones : [{ label: 'WhatsApp Hotline', number: settings.whatsappNumber, display: settings.whatsappDisplay }];
@@ -14,21 +15,21 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 xl:gap-14 mb-12">
           {/* Brand Info */}
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-sm bg-amber-600 flex items-center justify-center text-white shadow-sm">
-                <Building2 className="w-6 h-6"/>
+            <Link href="/" className="flex items-center gap-3.5">
+              <div className="h-14 w-auto flex items-center justify-center shrink-0">
+                <SeriusLogo className="h-full w-auto"/>
               </div>
               <div className="flex flex-col">
-                <span className="font-serif text-2xl font-bold tracking-wider text-white">
-                  SPRIO<span className="text-amber-500">.</span>
+                <span className="font-serif text-xl font-bold tracking-[0.14em] text-white">
+                  SERIUS DESIGN
                 </span>
-                <span className="text-[10px] tracking-[0.25em] uppercase text-stone-400 font-medium -mt-1">
-                  Architect &amp; Interior
+                <span className="text-[10px] tracking-[0.22em] uppercase text-[#B89768] font-medium -mt-0.5">
+                  Arsitektur &amp; Interior
                 </span>
               </div>
             </Link>
             <p className="text-stone-400 text-sm leading-relaxed">
-              Biro konsultan arsitektur dan desain interior terkemuka di Indonesia. Menghadirkan mahakarya desain hunian mewah, villa tropis, dan bangunan komersial berstandar internasional.
+              Studio Arsitektur, Desain Rumah, Interior &amp; Konstruksi Bangunan. Menyatukan ketegasan struktur arsitektur dengan kehangatan ruang interior yang berkelas dan abadi.
             </p>
             <div className="flex items-center space-x-3 pt-2">
               <a href="#" className="w-9 h-9 rounded-sm bg-stone-900 flex items-center justify-center text-stone-300 hover:text-white hover:bg-amber-600 transition-colors" title="Website Resmi">
@@ -131,7 +132,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-stone-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-stone-500 gap-4">
-          <p>© 2026 SPRIO Architect &amp; Interior. Hak Cipta Dilindungi Undang-Undang.</p>
+          <p>© 2026 SERIUS DESIGN — Studio Arsitektur, Desain Rumah &amp; Interior. Hak Cipta Dilindungi.</p>
           <div className="flex items-center space-x-6">
             <Link href="/admin" className="hover:text-stone-300 transition-colors">
               Staff Portal

@@ -2,7 +2,8 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Building2 } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import SeriusLogo from '@/components/common/SeriusLogo';
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [isScrolled, setIsScrolled] = useState(false);
@@ -47,22 +48,20 @@ export default function Navbar() {
         <div className={`flex items-center justify-between transition-all duration-300 ${isScrolled ? 'h-16 sm:h-20' : 'h-20 sm:h-24'}`}>
           {/* 1. Left: Logo and Company Name pinned to the far left edge */}
           <div className="flex items-center min-w-[200px] lg:min-w-[280px]">
-            <Link href="/" className="flex items-center gap-2.5 group">
-              <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xs flex items-center justify-center transition-all duration-300 shadow-sm ${isScrolled
-            ? 'bg-amber-500/10 border border-amber-500/30 text-amber-600 group-hover:bg-amber-600 group-hover:text-white'
-            : 'bg-black/40 border border-white/20 text-amber-400 group-hover:bg-amber-500 group-hover:text-stone-950 backdrop-blur-xs'}`}>
-                <Building2 className="w-5 h-5 sm:w-6 sm:h-6"/>
+            <Link href="/" className="flex items-center gap-3 group">
+              <div className="h-11 sm:h-14 w-auto flex items-center justify-center shrink-0">
+                <SeriusLogo className="h-full w-auto drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]"/>
               </div>
               <div className="flex flex-col">
-                <span className={`font-serif text-xl sm:text-2xl font-bold tracking-wider transition-colors ${isScrolled
-            ? 'text-stone-900 group-hover:text-amber-600'
-            : 'text-white group-hover:text-amber-400 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]'}`}>
-                  SPRIO<span className="text-amber-500">.</span>
+                <span className={`font-serif text-lg sm:text-xl font-bold tracking-[0.14em] transition-colors ${isScrolled
+            ? 'text-[#2B2623] group-hover:text-[#B89768]'
+            : 'text-white group-hover:text-[#B89768] drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]'}`}>
+                  SERIUS DESIGN
                 </span>
-                <span className={`text-[9px] sm:text-[10px] tracking-[0.28em] uppercase font-medium -mt-1 transition-colors ${isScrolled
+                <span className={`text-[9px] sm:text-[10px] tracking-[0.22em] uppercase font-medium -mt-0.5 transition-colors ${isScrolled
             ? 'text-stone-500'
-            : 'text-stone-100 drop-shadow-[0_1px_3px_rgba(0,0,0,0.85)]'}`}>
-                  Architect & Interior
+            : 'text-stone-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.85)]'}`}>
+                  Arsitektur &amp; Interior
                 </span>
               </div>
             </Link>

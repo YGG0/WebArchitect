@@ -57,7 +57,7 @@ export default function ProjectCard({ project }) {
         {/* Bottom info — always visible */}
         <div className="absolute bottom-0 left-0 w-full p-5 sm:p-6 pointer-events-none">
           <h3
-            className="font-serif text-white mb-1 group-hover:text-[#FF4B34] transition-colors duration-300"
+            className="font-serif text-white mb-1 group-hover:text-[#B89768] transition-colors duration-300"
             style={{ fontSize: 'clamp(18px, 2vw, 24px)', fontWeight: 500, lineHeight: 1.2, letterSpacing: '-0.3px' }}
           >
             {project.title}
@@ -67,7 +67,7 @@ export default function ProjectCard({ project }) {
             className="flex items-center gap-2"
             style={{ fontFamily: 'Inter, sans-serif', fontSize: '12px', fontWeight: 400, color: 'rgba(255,255,255,0.65)', letterSpacing: '0px' }}
           >
-            <MapPin className="w-3 h-3 shrink-0" style={{ color: 'var(--color-accent-2)' }} />
+            <MapPin className="w-3 h-3 shrink-0" style={{ color: '#B89768' }} />
             <span>{project.location}</span>
             <span style={{ color: 'rgba(255,255,255,0.3)' }}>·</span>
             <span>{project.year}</span>
@@ -76,7 +76,7 @@ export default function ProjectCard({ project }) {
           {/* Privalia hairline — appears on hover */}
           <div
             className="mt-3 w-0 group-hover:w-12 transition-all duration-500 ease-out"
-            style={{ height: '1px', background: 'var(--color-accent-2)' }}
+            style={{ height: '1px', background: '#B89768' }}
           />
         </div>
       </Link>

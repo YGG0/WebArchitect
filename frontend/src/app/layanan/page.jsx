@@ -12,7 +12,7 @@ import {
     Compass,
     Trees,
     FileCheck2,
-    CheckCircle2,
+    Check,
     MessageCircle,
     ArrowRight,
     FileSpreadsheet,
@@ -103,7 +103,7 @@ export default function ServicesPage() {
     const [openFaq, setOpenFaq] = useState(0);
 
     return (
-      <div className="min-h-screen flex flex-col bg-white">
+      <div className="min-h-screen flex flex-col bg-[#1e1e1e] text-[#f5f5f5]">
         <Navbar />
 
         <main className="flex-1">
@@ -137,7 +137,7 @@ export default function ServicesPage() {
                   marginBottom: '16px',
                 }}
               >
-                SPRIO Architect &amp; Interior
+                SERIUS DESIGN • Studio Arsitektur &amp; Interior
               </span>
               <h1
                 className="font-serif text-white mb-5"
@@ -186,7 +186,7 @@ export default function ServicesPage() {
           </section>
 
           {/* Detailed Services Listing */}
-          <section className="py-24 bg-white">
+          <section className="py-24 bg-[#1e1e1e]">
             <div className="max-w-7xl mx-auto px-4 sm:px-12 space-y-24">
               {SERVICES_DATA.map((srv, idx) => (
                 <ScrollReveal key={srv.id} animation="fade-up">
@@ -221,8 +221,8 @@ export default function ServicesPage() {
                     {/* Details */}
                     <div className={`lg:col-span-6 space-y-6 ${idx % 2 === 1 ? 'lg:order-1' : ''}`}>
                       <div
-                        className="w-14 h-14 flex items-center justify-center text-white"
-                        style={{ background: 'var(--color-primary)', borderRadius: 0 }}
+                        className="w-14 h-14 flex items-center justify-center"
+                        style={{ background: 'rgba(184, 151, 104, 0.1)', border: '1px solid rgba(184, 151, 104, 0.5)', color: '#B89768', borderRadius: 0 }}
                       >
                         {iconMap[srv.iconName] || <Building2 className="w-7 h-7" />}
                       </div>
@@ -265,7 +265,7 @@ export default function ServicesPage() {
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           {srv.features.map((feat, fIdx) => (
                             <div key={fIdx} className="flex items-start gap-2" style={{ fontSize: '13px', color: 'var(--color-body)' }}>
-                              <CheckCircle2 style={{ color: 'var(--color-primary)', flexShrink: 0, marginTop: '2px' }} className="w-4 h-4" />
+                              <Check style={{ color: '#B89768', flexShrink: 0, marginTop: '2px' }} strokeWidth={2.3} className="w-5 h-5" />
                               <span>{feat}</span>
                             </div>
                           ))}
@@ -304,7 +304,7 @@ export default function ServicesPage() {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
@@ -319,7 +319,7 @@ export default function ServicesPage() {
                 </h2>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0" style={{ border: '1px solid var(--color-hairline)', background: '#FFFFFF' }}>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0" style={{ border: '1px solid var(--color-hairline)', background: '#1e1e1e' }}>
                 {SPECIALIST_SERVICES.map((item, idx) => (
                   <div
                     key={idx}
@@ -327,8 +327,8 @@ export default function ServicesPage() {
                     style={{ borderRight: idx < 3 ? '1px solid var(--color-hairline)' : 'none', borderRadius: 0 }}
                   >
                     <div
-                      className="w-11 h-11 flex items-center justify-center text-white"
-                      style={{ background: 'var(--color-primary)', borderRadius: 0 }}
+                      className="w-11 h-11 flex items-center justify-center"
+                      style={{ background: 'rgba(184, 151, 104, 0.1)', border: '1px solid rgba(184, 151, 104, 0.5)', color: '#B89768', borderRadius: 0 }}
                     >
                       {item.icon}
                     </div>
@@ -345,7 +345,7 @@ export default function ServicesPage() {
           </section>
 
           {/* Service Workflow */}
-          <section className="py-24 bg-white" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
+          <section className="py-24 bg-[#1e1e1e]" style={{ borderBottom: '1px solid var(--color-hairline)' }}>
             <div className="max-w-7xl mx-auto px-4 sm:px-12">
               <div className="text-center max-w-2xl mx-auto mb-16">
                 <span
@@ -355,7 +355,7 @@ export default function ServicesPage() {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
@@ -377,7 +377,7 @@ export default function ServicesPage() {
                     className="p-7 space-y-4"
                     style={{ background: 'var(--color-surface)', border: '1px solid var(--color-hairline)', borderRadius: 0 }}
                   >
-                    <span className="font-serif block" style={{ fontSize: '36px', fontWeight: 500, lineHeight: 1, color: 'var(--color-primary)' }}>
+                    <span className="font-serif block" style={{ fontSize: '36px', fontWeight: 500, lineHeight: 1, color: '#B89768' }}>
                       {step.num}
                     </span>
                     <h3 className="font-serif" style={{ fontSize: '22px', fontWeight: 500, color: 'var(--color-ink)' }}>
@@ -393,7 +393,7 @@ export default function ServicesPage() {
           </section>
 
           {/* FAQ Section */}
-          <section className="py-24 bg-white">
+          <section className="py-24 bg-[#1e1e1e]">
             <div className="max-w-4xl mx-auto px-4 sm:px-12">
               <div className="text-center mb-14">
                 <span
@@ -403,7 +403,7 @@ export default function ServicesPage() {
                     fontWeight: 500,
                     letterSpacing: '1.2px',
                     textTransform: 'uppercase',
-                    color: 'var(--color-primary)',
+                    color: '#B89768',
                     display: 'block',
                     marginBottom: '10px',
                   }}
@@ -429,7 +429,7 @@ export default function ServicesPage() {
                           {faq.q}
                         </span>
                         {isOpen ? (
-                          <ChevronUp className="w-4 h-4 shrink-0" style={{ color: 'var(--color-primary)' }} />
+                          <ChevronUp className="w-4 h-4 shrink-0" style={{ color: '#B89768' }} />
                         ) : (
                           <ChevronDown className="w-4 h-4 shrink-0" style={{ color: 'var(--color-muted)' }} />
                         )}

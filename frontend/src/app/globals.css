@@ -1,21 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #333333;
+  --background: #1e1e1e;
+  --foreground: #f5f5f5;
 
-  /* Privalia Design Tokens */
+  /* Privalia x SERIUS DESIGN Dark Grey Theme Tokens */
   --color-primary: #64000D;
   --color-accent-1: #FF3B2E;
   --color-accent-2: #FF4B34;
-  --color-canvas: #FFFFFF;
-  --color-surface: #EEEEEE;
-  --color-ink: #333333;
-  --color-body: #555555;
-  --color-muted: #6E6E6E;
-  --color-hairline: #E5E5E5;
-  --color-neutral-1: #D6D6D6;
-  --color-neutral-2: #BCBCBC;
+  --color-gold: #B89768;
+  --color-canvas: #1e1e1e;
+  --color-surface: #2a2a2a;
+  --color-ink: #ffffff;
+  --color-body: #d4d4d4;
+  --color-muted: #a3a3a3;
+  --color-hairline: rgba(255, 255, 255, 0.12);
+  --color-neutral-1: rgba(255, 255, 255, 0.2);
+  --color-neutral-2: rgba(255, 255, 255, 0.32);
 }
 
 @theme inline {
@@ -64,7 +65,7 @@
 }
 .btn-privalia-filled:disabled { opacity: 0.35; }
 
-/* Privalia Button: Outline (burgundy) */
+/* Privalia Button: Outline (terang untuk dark grey, atau burgundi) */
 .btn-privalia-outline {
   display: inline-flex;
   align-items: center;
@@ -73,13 +74,13 @@
   height: 48px;
   padding: 0 20px;
   background-color: transparent;
-  color: var(--color-primary);
+  color: #ffffff;
   font-family: "Inter", sans-serif;
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 1.3px;
   text-transform: uppercase;
-  border: 1px solid var(--color-primary);
+  border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 0px;
   transition: background-color 200ms, border-color 200ms, color 200ms;
   cursor: pointer;
@@ -88,7 +89,7 @@
 .btn-privalia-outline:hover {
   background-color: var(--color-primary);
   border-color: var(--color-primary);
-  color: var(--color-canvas);
+  color: #ffffff;
 }
 .btn-privalia-outline:disabled { opacity: 0.7; }
 

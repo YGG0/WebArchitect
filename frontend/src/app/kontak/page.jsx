@@ -14,7 +14,7 @@ export default function ContactPage() {
         : getWhatsAppUrl('Halo SPRIO Architect, saya ingin konsultasi mengenai desain arsitektur.');
 
     return (
-      <div className="min-h-screen flex flex-col bg-white">
+      <div className="min-h-screen flex flex-col bg-white text-stone-900">
         <Navbar />
 
         <main className="flex-1">
