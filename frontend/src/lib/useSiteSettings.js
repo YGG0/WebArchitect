@@ -22,9 +22,9 @@ export const DEFAULT_SITE_SETTINGS = {
 
   tentangTitle: 'Tentang SERIUS DESIGN',
   tentangDesc: 'Studio Arsitektur, Desain Rumah, Interior & Konstruksi Bangunan yang mengedepankan ketelitian desain, kesederhanaan berkelas, dan presisi teknis.',
-  tentangHeadline: 'Latar Belakang & Konsep Desain',
-  tentangBody1: 'Sebagai perusahaan yang bergerak di bidang desain rumah, desain interior, dan bangunan, SERIUS DESIGN membutuhkan identitas visual dan arah strategis yang memancarkan kredibilitas teknis sekaligus kepekaan estetika tingkat tinggi. Nama \'SERIUS\' merepresentasikan komitmen penuh, ketelitian pengerjaan, dan profesionalisme tanpa kompromi dalam mewujudkan ruang impian klien.',
-  tentangBody2: 'Pendekatan desain logo ini menggabungkan bentuk geometris arsitektural yang presisi dengan monogram inisial \'S\' dan \'D\' yang tersirat secara halus. Identitas visual tersebut berakar langsung pada visi, misi, dan nilai kerja perusahaan.',
+  tentangHeadline: 'Latar Belakang Perusahaan',
+  tentangBody1: 'Sebagai perusahaan yang bergerak di bidang desain rumah, desain interior, dan bangunan, SERIUS DESIGN memancarkan kredibilitas teknis sekaligus kepekaan estetika tingkat tinggi. Nama \'SERIUS\' merepresentasikan komitmen penuh, ketelitian pengerjaan, dan profesionalisme tanpa kompromi dalam mewujudkan ruang impian klien.',
+  tentangBody2: 'Pendekatan kerja kami berakar langsung pada visi, misi, dan nilai kerja perusahaan—menyatukan ketegasan struktur arsitektur dengan kehangatan tata ruang interior yang elegan, fungsional, dan abadi (timeless).',
   tentangBannerImage: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=2200&q=85',
   tentangSideImage: '/studio-serius.jpg',
 

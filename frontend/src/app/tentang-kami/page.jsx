@@ -37,46 +37,6 @@ const VALUES = [
   },
 ];
 
-const TIMELINE = [
-  { year: 'Konsep', title: 'Analisis & Latar Belakang', desc: 'Memahami karakter pemilik, kebutuhan ruang, dan potensi lahan secara menyeluruh sebelum merancang.' },
-  { year: 'Struktur', title: 'Perencanaan Arsitektural Presisi', desc: 'Menggabungkan ketegasan struktur bangunan dan proporsi fasad yang elegan serta kokoh.' },
-  { year: 'Interior', title: 'Kehangatan Tata Ruang', desc: 'Menyelaraskan estetika ruang dalam, pencahayaan alami, dan pemilihan material berkualitas.' },
-  { year: 'DED & RAB', title: 'Gambar Kerja & Estimasi Matang', desc: 'Menyusun dokumen teknis lengkap dan anggaran terukur agar siap dieksekusi di lapangan.' },
-  { year: 'Realisasi', title: 'Kemitraan Hingga Selesai', desc: 'Mendampingi klien secara transparan dari konsep awal hingga bangunan berdiri kokoh dan nyaman dihuni.' },
-];
-
-const VISUAL_PHILOSOPHY = [
-  {
-    num: '01',
-    title: 'Garis Atap Bersudut Runcing',
-    desc: 'Melambangkan fokus utama perusahaan di bidang arsitektur, hunian, dan konstruksi bangunan, sekaligus mencerminkan naungan, perlindungan, serta orientasi pada standar kualitas tertinggi.',
-  },
-  {
-    num: '02',
-    title: 'Bingkai Kotak Perspektif Ruang',
-    desc: 'Merepresentasikan keahlian di bidang desain interior dan tata ruang—menggambarkan kedalaman dimensi ruangan, presisi struktur, serta ketelitian dalam merancang setiap sudut bangunan.',
-  },
-  {
-    num: '03',
-    title: "Monogram 'S' dan 'D' Tersirat",
-    desc: 'Huruf S dan D dilebur secara halus ke dalam garis arsitektur yang berkesinambungan. Mencerminkan alur kerja harmonis, fleksibilitas kreativitas yang menyatu dengan ketegasan teknis, serta identitas Serius Design.',
-  },
-  {
-    num: '04',
-    title: 'Garis Tipis Berkesinambungan',
-    desc: 'Ketebalan garis yang halus dan menyatu dari satu elemen ke elemen lainnya melambangkan proses pengerjaan terintegrasi dari hulu ke hilir—mulai dari konsep arsitektur luar hingga detail interior di dalamnya.',
-  },
-  {
-    num: '05',
-    title: 'Tipografi Serif Klasik Modern',
-    desc: "Penggunaan huruf kapital (uppercase) bergaya serif yang proporsional memberikan kesan berwibawa, matang, dapat diandalkan, dan abadi (timeless)—selaras dengan kata 'SERIUS' sebagai komitmen profesionalisme.",
-  },
-  {
-    num: '06',
-    title: 'Palet Champagne Gold & Charcoal',
-    desc: 'Warna emas sampanye (#B89768) melambangkan kemewahan bersahaja (understated luxury), nilai estetika tinggi, dan kehangatan ruang; sementara arang gelap menegaskan ketegasan, integritas, dan kestabilan bisnis.',
-  },
-];
 export default function AboutPage() {
     const settings = useSiteSettings();
     return (<div className="min-h-screen flex flex-col bg-[#1e1e1e] text-[#f5f5f5]">
@@ -200,10 +160,10 @@ export default function AboutPage() {
                   <div style={{width:'40px', height:'1px', background:'#B89768'}}/>
                   <ul className="space-y-3">
                     {[
-                      'Merancang Ruang secara Holistik dan Terintegrasi: Menyatukan kekuatan struktur eksterior dengan kehangatan serta estetika tata ruang interior dalam satu alur perencanaan yang harmonis.',
-                      'Menjunjung Tinggi Presisi dan Keseriusan Teknis: Memberikan solusi desain yang matang, terukur, dan dapat diandalkan di setiap detail konstruksi.',
-                      'Menghadirkan Kemewahan yang Bersahaja (Understated Luxury): Mengutamakan kesederhanaan garis modern, material berkualitas, dan pemanfaatan ruang optimal.',
-                      'Membangun Kemitraan Profesional yang Transparan: Mendampingi klien dari tahap konsep hingga realisasi pembangunan dengan komunikasi lugas dan komitmen penuh.',
+                      'Merancang Ruang secara Holistik dan Terintegrasi: Menyatukan kekuatan struktur eksterior (bangunan dan rumah) dengan kehangatan serta estetika tata ruang interior dalam satu alur perencanaan yang harmonis.',
+                      'Menjunjung Tinggi Presisi dan Keseriusan Teknis: Memberikan solusi desain yang matang, terukur, dan dapat diandalkan di setiap detail konstruksi, memastikan setiap rancangan tidak hanya indah secara visual, tetapi juga kokoh dan nyaman dihuni.',
+                      'Menghadirkan Kemewahan yang Bersahaja (Understated Luxury): Mengutamakan kesederhanaan garis modern, pemilihan material berkualitas, dan pemanfaatan ruang secara optimal untuk menciptakan hunian yang relevan lintas waktu.',
+                      'Membangun Kemitraan Profesional yang Transparan: Mendampingi setiap klien dari tahap konsep hingga realisasi pembangunan dengan komunikasi yang lugas, etika kerja tinggi, dan komitmen penuh terhadap kualitas hasil akhir.',
                     ].map((m, i) => (
                       <li key={i} className="flex items-start gap-3" style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.6, color:'var(--color-body)'}}>
                         <Check className="w-5 h-5 shrink-0 mt-0.5" strokeWidth={2.3} style={{color:'#B89768'}}/>
@@ -248,244 +208,17 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* MAKNA NAMA DAN LOGO (Layout Referensi 2 Kolom) */}
-        <section className="py-24 bg-[#1e1e1e]" style={{borderTop:'1px solid var(--color-hairline)'}}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-12">
-            <div
-              className="p-8 sm:p-12 lg:p-14"
-              style={{
-                background: '#242424',
-                border: '1px solid rgba(184, 151, 104, 0.45)',
-                borderRadius: '14px',
-              }}
-            >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-                {/* Kolom Kiri: Judul & Logo SERIUS DESIGN di Tengah */}
-                <div className="lg:col-span-5 flex flex-col items-center justify-center text-center space-y-8">
-                  <div>
-                    <h2
-                      className="font-serif tracking-wider uppercase"
-                      style={{fontSize:'clamp(24px, 3vw, 32px)', fontWeight:500, color:'#B89768', letterSpacing:'0.08em'}}
-                    >
-                      Makna Nama dan Logo
-                    </h2>
-                    <div className="mt-3 mx-auto" style={{width:'48px', height:'1px', background:'#B89768'}}/>
-                  </div>
-
-                  {/* Logo Besar SERIUS DESIGN */}
-                  <div className="py-2 flex flex-col items-center justify-center">
-                    <img
-                      src="/logo-serius.png?v=2"
-                      alt="Logo SERIUS DESIGN"
-                      className="w-48 sm:w-56 h-auto object-contain mb-4"
-                    />
-                    <span
-                      className="font-serif uppercase text-white"
-                      style={{fontSize:'clamp(24px, 2.8vw, 30px)', fontWeight:500, letterSpacing:'0.18em'}}
-                    >
-                      SERIUS DESIGN
-                    </span>
-                  </div>
-                </div>
-
-                {/* Kolom Kanan: Daftar Bullet Makna Elemen Visual */}
-                <div className="lg:col-span-7 space-y-4 lg:pl-6" style={{borderLeft:'1px solid rgba(255,255,255,0.08)'}}>
-                  <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', color:'var(--color-body)', marginBottom:'12px'}}>
-                    Logo <strong className="text-white">SERIUS DESIGN</strong> memadukan garis geometris arsitektural dan monogram <strong className="text-white">S-D</strong>, yang terdiri dari:
-                  </p>
-
-                  <ul className="space-y-3.5">
-                    {VISUAL_PHILOSOPHY.map((item) => (
-                      <li key={item.num} className="flex items-start gap-3" style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.65, color:'var(--color-body)'}}>
-                        <span className="mt-2 w-1.5 h-1.5 rounded-full shrink-0" style={{background:'#B89768'}}/>
-                        <span>
-                          <strong className="text-white">{item.title}</strong> — {item.desc}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* SPESIFIKASI SISTEM IDENTITAS VISUAL */}
-        <section className="py-24" style={{background:'var(--color-surface)', borderTop:'1px solid var(--color-hairline)'}}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-12 space-y-12">
-            <div className="text-center max-w-2xl mx-auto">
-              <h2 className="font-serif" style={{fontSize:'clamp(28px, 3.5vw, 40px)', fontWeight:500, lineHeight:1.15, color:'var(--color-ink)'}}>
-                Spesifikasi Sistem Identitas Visual
-              </h2>
-              <div className="mx-auto mt-4 mb-5" style={{width:'48px', height:'1px', background:'#B89768'}}/>
-              <p style={{fontFamily:'Inter,sans-serif', fontSize:'15px', lineHeight:1.6, color:'var(--color-body)'}}>
-                Untuk menjaga konsistensi tampilan merek di seluruh media cetak maupun digital, berikut adalah standar palet warna, tipografi, dan aturan penggunaan logo SERIUS DESIGN.
-              </p>
-            </div>
-
-            {/* Standar Palet Warna */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[
-                { name: 'Champagne Gold', hex: '#B89768', rgb: 'RGB (184, 151, 104)', role: 'Warna utama ikon monogram & aksen kemewahan arsitektural.' },
-                { name: 'Deep Espresso Charcoal', hex: '#2B2623', rgb: 'RGB (43, 38, 35)', role: 'Warna utama tipografi brand, judul dokumen, dan kontras tegas.' },
-                { name: 'Warm Ivory White', hex: '#FAF8F5', rgb: 'RGB (250, 248, 245)', role: 'Warna latar belakang bersih yang memberikan kesan lapang & hangat.' },
-              ].map((sw, idx) => (
-                <div
-                  key={idx}
-                  className="overflow-hidden"
-                  style={{background:'#1e1e1e', border:'1px solid rgba(184, 151, 104, 0.35)', borderRadius:'12px'}}
-                >
-                  <div className="h-24 w-full" style={{background: sw.hex, borderBottom:'1px solid rgba(255,255,255,0.1)'}}/>
-                  <div className="p-6 space-y-2">
-                    <h3 className="font-serif text-white" style={{fontSize:'22px', fontWeight:500}}>
-                      {sw.name}
-                    </h3>
-                    <div style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:600, color:'#B89768', letterSpacing:'0.06em'}}>
-                      HEX {sw.hex} • {sw.rgb}
-                    </div>
-                    <p style={{fontFamily:'Inter,sans-serif', fontSize:'13px', lineHeight:1.6, color:'var(--color-body)'}}>
-                      {sw.role}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            {/* Panduan Tipografi & Zona Aman Logo */}
-            <div className="p-8 space-y-4" style={{background:'#1e1e1e', border:'1px solid var(--color-hairline)', borderRadius:'12px'}}>
-              <h3 className="font-serif text-white" style={{fontSize:'24px', fontWeight:500}}>
-                Panduan Tipografi &amp; Zona Aman Logo
-              </h3>
-              <div style={{width:'40px', height:'1px', background:'#B89768'}}/>
-              <ul className="space-y-3 pt-2">
-                {[
-                  { label: 'Tipografi Utama (Logotype & Judul)', text: 'Menggunakan jenis huruf Serif klasik berproporsi tinggi (seperti Cinzel, Cormorant Garamond, atau Georgia) dengan spasi antarhuruf (tracking) yang lega untuk menghadirkan nuansa galeri arsitektur.' },
-                  { label: 'Tipografi Pendukung (Teks Dokumen & Teknis)', text: 'Menggunakan Sans-Serif geometris yang bersih (seperti Inter, Montserrat, atau Plus Jakarta Sans) agar mudah dibaca pada gambar kerja, RAB, dan spesifikasi material.' },
-                  { label: 'Zona Aman (Clear Space) & Skala Minimum', text: "Pertahankan jarak kosong minimal sebesar 1x tinggi huruf 'S' di sekeliling logo. Untuk media cetak fisik, ukuran lebar minimum logo yang disarankan adalah 25 mm agar garis tipis monogram tetap tercetak tajam." },
-                ].map((item, i) => (
-                  <li key={i} className="flex items-start gap-3" style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.65, color:'var(--color-body)'}}>
-                    <Check className="w-5 h-5 shrink-0 mt-0.5" strokeWidth={2.3} style={{color:'#B89768'}}/>
-                    <span><strong className="text-white">{item.label}:</strong> {item.text}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Ringkasan Evolusi Konsep Desain (3 Kolom + Gambar dari PDF) */}
-            <div className="p-8 space-y-6" style={{background:'#1e1e1e', border:'1px solid var(--color-hairline)', borderRadius:'12px'}}>
-              <div>
-                <h3 className="font-serif text-white" style={{fontSize:'24px', fontWeight:500}}>
-                  Ringkasan Evolusi Konsep Desain
-                </h3>
-                <div className="mt-3" style={{width:'40px', height:'1px', background:'#B89768'}}/>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {[
-                  { img: '/evolusi-1.png?v=3', step: 'Tahap 1: Konsep Denah Awal', desc: 'Struktur garis denah lantai & atap.' },
-                  { img: '/evolusi-2.png?v=3', step: 'Tahap 2: Eksplorasi Minimalis', desc: 'Penyederhanaan garis tunggal kontemporer.' },
-                  { isFinal: true, step: 'Tahap 3: Final Elegan (Terpilih)', desc: 'Monogram S-D tersirat & palet Champagne Gold.', highlight: true },
-                ].map((ev, i) => (
-                  <div
-                    key={i}
-                    className="overflow-hidden flex flex-col p-6"
-                    style={{
-                      background: '#242424',
-                      border: ev.highlight ? '1px solid #B89768' : '1px solid rgba(255,255,255,0.1)',
-                      borderRadius: '10px',
-                    }}
-                  >
-                    <div className="flex items-center justify-center h-36 w-full">
-                      {ev.isFinal ? (
-                        <div className="flex flex-col items-center justify-center h-[104px]">
-                          <img src="/logo-serius.png?v=2" alt={ev.step} className="h-20 w-auto object-contain mb-2"/>
-                          <span className="font-serif uppercase text-white leading-none" style={{fontSize:'16px', fontWeight:500, letterSpacing:'0.16em'}}>
-                            SERIUS DESIGN
-                          </span>
-                        </div>
-                      ) : (
-                        <img src={ev.img} alt={ev.step} className="h-[104px] w-auto object-contain"/>
-                      )}
-                    </div>
-                    <div className="pt-4 mt-2 text-center space-y-1.5 flex-1 flex flex-col justify-start" style={{borderTop:'1px solid rgba(255,255,255,0.08)'}}>
-                      <div className="font-serif" style={{fontSize:'17px', fontWeight:600, color: ev.highlight ? '#B89768' : '#FFFFFF'}}>
-                        {ev.step}
-                      </div>
-                      <p style={{fontFamily:'Inter,sans-serif', fontSize:'13px', lineHeight:1.5, color:'var(--color-body)'}}>
-                        {ev.desc}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* APLIKASI MOCKUP PRODUK & IDENTITAS STUDIO */}
-        <section className="py-24 bg-[#1e1e1e]" style={{borderTop:'1px solid var(--color-hairline)'}}>
-          <div className="max-w-7xl mx-auto px-4 sm:px-12 space-y-12">
-            <div className="text-center max-w-2xl mx-auto">
-              <h2 className="font-serif" style={{fontSize:'clamp(28px, 3.5vw, 40px)', fontWeight:500, lineHeight:1.15, color:'var(--color-ink)'}}>
-                Aplikasi Identitas &amp; Ruang Studio
-              </h2>
-              <div className="mx-auto mt-4 mb-5" style={{width:'48px', height:'1px', background:'#B89768'}}/>
-              <p style={{fontFamily:'Inter,sans-serif', fontSize:'15px', lineHeight:1.6, color:'var(--color-body)'}}>
-                Penerapan identitas visual SERIUS DESIGN pada perangkat presentasi klien dan elemen interior ruang studio.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div className="overflow-hidden flex flex-col justify-between" style={{background:'#242424', border:'1px solid rgba(184, 151, 104, 0.35)', borderRadius:'12px'}}>
-                <div>
-                  <div className="aspect-[16/10] w-full overflow-hidden">
-                    <img src="/presentasi-serius.jpg" alt="Perangkat Presentasi Klien SERIUS DESIGN" className="w-full h-full object-cover"/>
-                  </div>
-                  <div className="p-8 space-y-3">
-                    <span style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:600, letterSpacing:'1.2px', textTransform:'uppercase', color:'#B89768'}}>
-                      01 • Materi Cetak Eksklusif
-                    </span>
-                    <h3 className="font-serif text-white" style={{fontSize:'24px', fontWeight:500, lineHeight:1.25}}>
-                      Perangkat Presentasi Klien
-                    </h3>
-                    <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.7, color:'var(--color-body)'}}>
-                      Penerapan teknik emboss dan hot-foil stamping emas sampanye di atas kertas katun bertekstur gading untuk buku portofolio proyek (hardcover), kartu nama eksekutif, serta plakat sampel material logam perunggu gelap.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="overflow-hidden flex flex-col" style={{background:'#242424', border:'1px solid rgba(184, 151, 104, 0.35)', borderRadius:'12px'}}>
-                <div className="aspect-[16/10] w-full overflow-hidden">
-                  <img src="/studio-serius.jpg?v=3" alt="Papan Nama Arsitektural 3D SERIUS DESIGN" className="w-full h-full object-cover"/>
-                </div>
-                <div className="p-8 space-y-3">
-                  <span style={{fontFamily:'Inter,sans-serif', fontSize:'12px', fontWeight:600, letterSpacing:'1.2px', textTransform:'uppercase', color:'#B89768'}}>
-                    02 • Interior Resepsionis Studio
-                  </span>
-                  <h3 className="font-serif text-white" style={{fontSize:'24px', fontWeight:500, lineHeight:1.25}}>
-                    Papan Nama Arsitektural 3D
-                  </h3>
-                  <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', lineHeight:1.7, color:'var(--color-body)'}}>
-                    Instalasi huruf timbul berbahan kuningan brushed champagne gold dan logam gelap di atas dinding batu alam limestone, menciptakan kesan pertama yang berwibawa dan hangat saat menyambut klien di kantor studio.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* CTA BOTTOM */}
-        <section className="py-24 text-white" style={{background:'var(--color-primary)'}}>
-          <div className="max-w-3xl mx-auto px-4 sm:px-12 text-center space-y-6">
-            <h2 className="font-serif text-white" style={{fontSize:'clamp(32px, 4vw, 48px)', fontWeight:500, lineHeight:1.1}}>
+        <section className="py-12 text-white" style={{background:'var(--color-primary)'}}>
+          <div className="max-w-3xl mx-auto px-4 sm:px-12 text-center space-y-4">
+            <h2 className="font-serif text-white" style={{fontSize:'clamp(24px, 3vw, 32px)', fontWeight:500, lineHeight:1.15}}>
               Siap Wujudkan Rumah Impian Anda?
             </h2>
-            <p style={{fontFamily:'Inter,sans-serif', fontSize:'16px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.75)'}}>
+            <p style={{fontFamily:'Inter,sans-serif', fontSize:'14px', fontWeight:300, lineHeight:1.6, color:'rgba(255,255,255,0.8)'}}>
               Konsultasikan kebutuhan dan visi Anda dengan tim arsitek kami. Tanpa biaya awal, tanpa komitmen.
             </p>
-            <div className="flex flex-wrap justify-center gap-4 pt-2">
-              <a href={getWhatsAppUrl('Halo SPRIO Architect, saya ingin konsultasi desain.')} target="_blank" rel="noopener noreferrer"
+            <div className="flex flex-wrap justify-center gap-3 pt-1">
+              <a href={getWhatsAppUrl('Halo SERIUS DESIGN, saya ingin konsultasi desain.')} target="_blank" rel="noopener noreferrer"
                 className="btn-privalia-filled inline-flex items-center gap-2">
                 <MessageCircle className="w-4 h-4"/>
                 Konsultasi Gratis via WhatsApp
